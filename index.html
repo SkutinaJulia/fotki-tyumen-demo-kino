@@ -312,6 +312,7 @@
     .brand-dot { width:12px; height:12px; border-radius:50%; background:var(--v-accent); }
     .hero__copy { max-width:min(49rem,62vw); }
     .hero__back img { width:100%; left:0; }
+    
     .hero__copy .v-display { font-size:clamp(2rem,4.2vw,4.6rem); }
     .hero__note { max-width:32vw; font-size:14px; }
     .hero__col { background:linear-gradient(to right,color-mix(in srgb,var(--v-canvas) 96%,transparent),color-mix(in srgb,var(--v-canvas) 84%,transparent) 32%,transparent 75%); }
@@ -358,7 +359,7 @@
 <div class="v-page">
   <span data-v-progress></span>
 
-  <header class="bar"><a class="bar__mark" href="#top"><span class="brand-dot" aria-hidden="true"></span>Fotki</a><nav class="bar__right" aria-label="Быстрые ссылки"><a class="bar__tel" href="#formaty">Форматы и цены</a><a class="v-btn" href="#calculator" >Рассчитать аренду</a></nav></header>
+  <header class="bar"><a class="bar__mark" href="#top"><span class="brand-dot" aria-hidden="true"></span>Fotki</a><nav class="bar__right" aria-label="Быстрые ссылки"><a class="bar__tel" href="#formaty">Форматы и цены</a><a class="v-btn" href="https://appevent.ru/w/9233" target="_blank" rel="noopener">Выбрать время</a></nav></header>
 
   <main>
 
@@ -367,7 +368,7 @@
     <div class="v-layer hero__back" data-v-parallax="-0.45"><picture><source media="(max-width:860px)" srcset="assets/hero-m.webp"><img src="assets/photo-1.webp" alt="Светлый интерьер Fotki" fetchpriority="high"></picture></div>
     <div class="hero__col" aria-hidden="true"></div>
     <div class="hero__note" data-v-cue="0 0.9 0 0.1"><span>Аренда от 30 минут</span><span>4,3 на Яндекс.Картах · 2 отзыва</span></div>
-    <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.9 0 0.1"><span class="v-label hero__label">Fotki · фотостудия · Тюмень</span><h1 class="v-display v-display--xl" data-v-kinetic="lines">Фотостудия в Тюмени – ваши истории в красивом свете</h1><p class="v-lede">Светлые интерьеры и новогодние локации 2026/2027 для вашей съемки.</p><div class="hero__cta"><a class="v-btn" href="#calculator" >Рассчитать аренду</a><a class="hero__tel" href="#ucheniki">Посмотреть интерьеры</a></div></div>
+    <div class="v-copy v-copy--lead hero__copy" data-v-cue="0 0.9 0 0.1"><span class="v-label hero__label">Fotki · фотостудия · Тюмень</span><h1 class="v-display v-display--xl" data-v-kinetic="lines">Фотостудия в Тюмени – ваши истории в красивом свете</h1><p class="v-lede">Светлые интерьеры и новогодние локации 2026/2027 для вашей съемки.</p><div class="hero__cta"><a class="v-btn" href="https://appevent.ru/w/9233" target="_blank" rel="noopener">Выбрать время</a><a class="hero__tel" href="#ucheniki">Посмотреть интерьеры</a></div></div>
   </div></section>
 
     
@@ -392,7 +393,7 @@
     
     <section class="v-section v-section--tight" data-v-act="flow" data-v-drift="#f3f3ed" id="formaty" aria-label="Форматы и цены"><div class="v-wrap prices">
     <div class="v-stack" data-v-in><h2 class="v-display v-display--lg">Формат и цена – до съемки</h2><ul class="plist"><li><span class="name">Аренда локаций · 30 минут</span><span class="note">Без услуг фотографа</span><span class="price v-nums">1 500 ₽</span></li><li><span class="name">Аренда локаций · 1 час</span><span class="note">Без услуг фотографа</span><span class="price v-nums">2 500 ₽</span></li><li><span class="name">Аренда локаций · 1,5 часа</span><span class="note">Без услуг фотографа</span><span class="price v-nums">4 000 ₽</span></li><li><span class="name">Съемка с фотографом</span><span class="note">Формат и стоимость уточните у студии</span><span class="price v-nums">уточнить</span></li></ul><p class="prices__incl">Источник: описание товара «Аренда локаций» в официальном ВК, проверено 11.12.2026. Фотограф не входит в аренду. Для экспресс-фотопроектов в источнике отдельный тариф – уточните условия.</p></div>
-    <aside class="prices__aside" data-v-in data-v-in-self><div class="incl"><figure class="incl__fig"><img class="" src="assets/photo-4.webp" alt="Сезонная локация" loading="eager" decoding="async" ><figcaption>Сезонная локация</figcaption></figure><div class="rent-calc" id="calculator"><h3>Рассчитать аренду</h3><label for="hours">Продолжительность, часов</label><input id="hours" type="number" inputmode="decimal" min="0.5" max="24" step="0.5" value="1" list="hour-options" aria-describedby="rent-note"><datalist id="hour-options"><option value="0.5"><option value="1"><option value="1.5"></datalist><p class="rent-total"><span>Стоимость аренды</span><output id="rent-total" aria-live="polite">2500 ₽</output></p><p id="rent-note">По опубликованному прайсу. Без фотографа. Свободное время и актуальный тариф подтвердит студия.</p><a class="v-btn" id="rent-send" href="https://vk.me/fotki_studio" target="_blank" rel="noopener">Скопировать расчет и открыть ВК</a><p id="rent-feedback" role="status"></p><a class="official-booking" href="https://appevent.ru/w/9233" target="_blank" rel="noopener">Открыть официальную запись Fotki</a></div></div></aside>
+    <aside class="prices__aside" data-v-in data-v-in-self><div class="incl"><figure class="incl__fig"><img class="" src="assets/photo-4.webp" alt="Сезонная локация" loading="eager" decoding="async" ><figcaption>Сезонная локация</figcaption></figure><div class="incl__body"><h3>Выберите удобное время</h3><p>Свободные часы и актуальные условия – в официальной записи студии.</p><a class="v-btn" href="https://appevent.ru/w/9233" target="_blank" rel="noopener">Выбрать время</a><p class="v-soft">Запись подтверждается студией.</p></div></div></aside>
   </div></section>
 
     
@@ -402,7 +403,7 @@
     
 
     
-    <section data-v-act="pin" data-v-span="1.15" data-v-drift="#fffefa" id="zapis" aria-label="Запись в фотостудию"><div data-v-stage><div class="close"><div class="close__inner"><div class="close__copy" data-v-in data-v-stagger="90"><h2 class="v-display v-display--lg">Ваша история начинается здесь</h2><p class="v-lede">Посмотрите условия, выберите время и подтвердите запись у студии.</p><div class="close__cta"><a class="v-btn" href="#calculator" >Рассчитать аренду</a><a class="hero__tel" href="https://vk.ru/fotki_studio" target="_blank" rel="noopener">Сообщество ВК</a></div><div class="close__meta"><span><b>Адрес</b>Тюмень, Пролетарская улица, 109А</span><span><b>Контакт студии</b>+7 (919) 944-39-02</span><span><b>Отзывы</b><a href="https://yandex.ru/maps/org/fotki/242818314821/" target="_blank" rel="noopener">4,3 на Яндекс.Картах</a></span><span><b>Запись</b>Подтверждается студией</span></div></div><figure class="close__fig" data-v-in data-v-in-self><img class="" src="assets/photo-6.webp" alt="Детали новогоднего оформления" loading="eager" decoding="async" ></figure></div><footer class="foot"><span>Fotki · Тюмень</span><span>Демонстрационный сайт · фотографии студии</span></footer></div></div></section>
+    <section data-v-act="pin" data-v-span="1.15" data-v-drift="#fffefa" id="zapis" aria-label="Запись в фотостудию"><div data-v-stage><div class="close"><div class="close__inner"><div class="close__copy" data-v-in data-v-stagger="90"><h2 class="v-display v-display--lg">Ваша история начинается здесь</h2><p class="v-lede">Посмотрите условия, выберите время и подтвердите запись у студии.</p><div class="close__cta"><a class="v-btn" href="https://appevent.ru/w/9233" target="_blank" rel="noopener">Выбрать время</a><a class="hero__tel" href="https://vk.ru/fotki_studio" target="_blank" rel="noopener">Сообщество ВК</a></div><div class="close__meta"><span><b>Адрес</b>Тюмень, Пролетарская улица, 109А</span><span><b>Контакт студии</b>+7 (919) 944-39-02</span><span><b>Отзывы</b><a href="https://yandex.ru/maps/org/fotki/242818314821/" target="_blank" rel="noopener">4,3 на Яндекс.Картах</a></span><span><b>Запись</b>Подтверждается студией</span></div></div><figure class="close__fig" data-v-in data-v-in-self><img class="" src="assets/photo-6.webp" alt="Детали новогоднего оформления" loading="eager" decoding="async" ></figure></div><footer class="foot"><span>Fotki · Тюмень</span><span>Демонстрационный сайт · фотографии студии</span></footer></div></div></section>
 
   </main>
 </div>
